@@ -3,8 +3,7 @@
    ============================================================= */
 
 export const CONFIG = {
-  // Replace [PROJECT_NAME] everywhere (HTML titles + here) once the name is chosen
-  APP_NAME: '[PROJECT_NAME]',
+  APP_NAME: 'Hanouti',
   APP_TAGLINE: 'Les petites boutiques de Tunisie, réunies au même endroit.',
 
   // Money & language

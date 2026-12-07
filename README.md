@@ -1,4 +1,4 @@
-# [PROJECT_NAME]
+# Hanouti
 
 Une plateforme qui réunit les petites boutiques tunisiennes (vêtements, cuisine maison, bijoux, cosmétiques, fait main) qui vendent aujourd'hui surtout sur Instagram, Facebook et TikTok.
 
@@ -53,4 +53,4 @@ data/            données de démo (JSON)
 
 ## Renommer le projet
 
-Rechercher/remplacer `[PROJECT_NAME]` dans tout le dossier (VS Code : `Ctrl+Shift+H`).
+Le nom apparaît dans `APP_NAME` (`js/config.js`) et dans le `<title>` de chaque page HTML.

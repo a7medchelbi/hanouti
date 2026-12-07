@@ -23,7 +23,7 @@ For the Bootstrap and JavaScript features used in each phase, see [TECHNIQUES.md
 | --- | --- |
 | `css/variables.css` | Every design decision as a CSS variable: colors, fonts, type scale, spacing, radius, shadows, motion. Editing this one file restyles the whole site (for when the Figma mockups are ready). |
 | `css/main.css` | Points Bootstrap's own variables (`--bs-*`) at our tokens, then defines the shared components: buttons, forms, navbar, footer, chips, badges, product card, shop card, category tile, empty state, skeletons, toasts. |
-| `js/config.js` | App settings: name (`[PROJECT_NAME]`), currency, locale, WhatsApp test number, localStorage key names, order statuses. |
+| `js/config.js` | App settings: name (`Hanouti`, chosen after phase 5), currency, locale, WhatsApp test number, localStorage key names, order statuses. |
 | `js/api.js` | The **only** file that reads or writes data. Loads the JSON seed into localStorage on the first visit, then every function reads and writes localStorage. |
 | `js/components.js` | Navbar and footer injected on every page, plus HTML builders for cards, empty states, skeletons and toasts. |
 | `js/utils.js` | Small helpers: read the URL, escape HTML, format prices and dates, ignore accents in search, debounce, build WhatsApp links. |
@@ -175,4 +175,3 @@ For the Bootstrap and JavaScript features used in each phase, see [TECHNIQUES.md
 
 ### Known limits
 - Some demo product photos don't match the product (e.g. "Jebba en lin brodée" shows a landscape). Replace them in `data/products.json` / `assets/images/` before a demo.
-- The project name is still the `[PROJECT_NAME]` placeholder (see README).

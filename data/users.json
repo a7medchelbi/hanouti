@@ -1,0 +1,92 @@
+[
+  {
+    "id": "u1",
+    "name": "Leïla Ben Romdhane",
+    "email": "vendeur1@demo.tn",
+    "password": "demo1234",
+    "phone": "21600000001",
+    "city": "Tunis",
+    "role": "seller",
+    "createdAt": "2025-03-12T10:00:00.000Z"
+  },
+  {
+    "id": "u2",
+    "name": "Karim Jaziri",
+    "email": "vendeur2@demo.tn",
+    "password": "demo1234",
+    "phone": "21600000002",
+    "city": "Sousse",
+    "role": "seller",
+    "createdAt": "2025-06-02T10:00:00.000Z"
+  },
+  {
+    "id": "u3",
+    "name": "Salma Chaabane",
+    "email": "vendeur3@demo.tn",
+    "password": "demo1234",
+    "phone": "21600000003",
+    "city": "Sfax",
+    "role": "seller",
+    "createdAt": "2024-11-20T10:00:00.000Z"
+  },
+  {
+    "id": "u4",
+    "name": "Amira Dridi",
+    "email": "vendeur4@demo.tn",
+    "password": "demo1234",
+    "phone": "21600000004",
+    "city": "Ariana",
+    "role": "seller",
+    "createdAt": "2025-09-15T10:00:00.000Z"
+  },
+  {
+    "id": "u5",
+    "name": "Rim Haddad",
+    "email": "vendeur5@demo.tn",
+    "password": "demo1234",
+    "phone": "21600000005",
+    "city": "Monastir",
+    "role": "seller",
+    "createdAt": "2025-01-08T10:00:00.000Z"
+  },
+  {
+    "id": "u6",
+    "name": "Hichem Ayari",
+    "email": "vendeur6@demo.tn",
+    "password": "demo1234",
+    "phone": "21600000006",
+    "city": "Nabeul",
+    "role": "seller",
+    "createdAt": "2025-04-27T10:00:00.000Z"
+  },
+  {
+    "id": "u7",
+    "name": "Sami Ben Salem",
+    "email": "vendeur7@demo.tn",
+    "password": "demo1234",
+    "phone": "21600000007",
+    "city": "Djerba",
+    "role": "seller",
+    "createdAt": "2025-02-14T10:00:00.000Z"
+  },
+  {
+    "id": "u8",
+    "name": "Ines Mabrouk",
+    "email": "vendeur8@demo.tn",
+    "password": "demo1234",
+    "phone": "21600000008",
+    "city": "Bizerte",
+    "role": "seller",
+    "createdAt": "2025-10-03T10:00:00.000Z"
+  },
+  {
+    "id": "u9",
+    "name": "Yasmine Trabelsi",
+    "email": "client@demo.tn",
+    "password": "demo1234",
+    "phone": "21600000009",
+    "city": "Tunis",
+    "role": "customer",
+    "createdAt": "2026-10-01T10:00:00.000Z"
+  }
+]

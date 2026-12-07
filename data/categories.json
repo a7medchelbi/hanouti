@@ -1,0 +1,32 @@
+[
+  {
+    "id": "vetements",
+    "name": "Vêtements",
+    "icon": "bi-person-standing-dress"
+  },
+  {
+    "id": "cuisine-maison",
+    "name": "Cuisine maison",
+    "icon": "bi-cup-hot"
+  },
+  {
+    "id": "accessoires",
+    "name": "Accessoires",
+    "icon": "bi-handbag"
+  },
+  {
+    "id": "cosmetiques",
+    "name": "Cosmétiques",
+    "icon": "bi-droplet"
+  },
+  {
+    "id": "fait-main",
+    "name": "Fait main",
+    "icon": "bi-palette"
+  },
+  {
+    "id": "bijoux",
+    "name": "Bijoux",
+    "icon": "bi-gem"
+  }
+]

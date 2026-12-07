@@ -1,0 +1,268 @@
+/* Styles used only by index.html */
+
+/* ---------- Hero ---------- */
+.hero {
+  padding-block: var(--space-6) var(--space-5);
+  background: var(--color-surface);
+}
+
+.hero__title {
+  max-width: 16ch;
+  margin-bottom: var(--space-4);
+  font-size: clamp(2.1rem, 1.5rem + 3.2vw, 3.6rem);
+  font-weight: var(--fw-heavy);
+  letter-spacing: -0.035em;
+}
+
+.hero__text {
+  max-width: 46ch;
+  margin-bottom: var(--space-5);
+  color: var(--color-text-muted);
+  font-size: var(--fs-md);
+}
+
+/* Big search: input + button joined in one rounded bar */
+.hero-search {
+  position: relative;
+  display: flex;
+  max-width: 540px;
+  padding: 4px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-md);
+}
+
+.hero-search:focus-within {
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-md), var(--focus-ring);
+}
+
+.hero-search .bi-search {
+  position: absolute;
+  left: 1.1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-muted);
+}
+
+.hero-search .form-control {
+  flex: 1;
+  min-width: 0;
+  padding-left: 2.6rem;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.hero-search .btn {
+  border-radius: var(--radius-pill);
+}
+
+.hero__popular {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-3);
+  margin: var(--space-4) 0 0;
+  font-size: var(--fs-sm);
+}
+
+.hero__popular a {
+  font-weight: var(--fw-semibold);
+}
+
+/* 3 product photos: one tall on the left, two stacked on the right */
+.hero-mosaic {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: var(--space-3);
+  height: 460px;
+}
+
+.hero-mosaic > :first-child {
+  grid-row: span 2;
+}
+
+.hero-mosaic .skeleton {
+  border-radius: var(--radius-xl);
+}
+
+.mosaic-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background: var(--color-surface-alt);
+}
+
+.mosaic-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-base);
+}
+
+.mosaic-item:hover img {
+  transform: scale(1.03);
+}
+
+/* Shop name + price label on each photo */
+.mosaic-item__tag {
+  position: absolute;
+  left: var(--space-3);
+  bottom: var(--space-3);
+  max-width: calc(100% - 2 * var(--space-3));
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: var(--fs-xs);
+  line-height: 1.3;
+  box-shadow: var(--shadow-md);
+}
+
+.mosaic-item__tag strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: var(--fs-sm);
+}
+
+
+/* ---------- Page load: the one orchestrated animation ----------
+   Title, text, search and links rise in one after the other,
+   then the product photos settle in. Turned off by "Reduced motion". */
+.hero__intro > * {
+  animation: hero-rise 700ms var(--ease-out) both;
+}
+
+.hero__intro > :nth-child(2) { animation-delay: 90ms; }
+.hero__intro > :nth-child(3) { animation-delay: 180ms; }
+.hero__intro > :nth-child(4) { animation-delay: 270ms; }
+
+/* Photos are added by JS once loaded, so they animate when they appear */
+.mosaic-item {
+  animation: mosaic-in 800ms var(--ease-out) both;
+}
+
+.mosaic-item:nth-child(2) { animation-delay: 120ms; }
+.mosaic-item:nth-child(3) { animation-delay: 240ms; }
+
+@keyframes hero-rise {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes mosaic-in {
+  from { opacity: 0; transform: scale(0.96); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* ---------- Shop bubbles ---------- */
+.bubbles-section {
+  padding-block: var(--space-4) var(--space-2);
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+}
+
+
+/* ---------- How it works ---------- */
+.steps {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.step {
+  position: relative;
+  padding: var(--space-5);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  counter-increment: step;
+}
+
+/* Step number in the corner (comes from the <ol> counter) */
+.step::before {
+  content: counter(step);
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-5);
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: var(--fw-heavy);
+  line-height: 1;
+  color: var(--color-border);
+}
+
+.step > i {
+  display: inline-flex;
+  margin-bottom: var(--space-3);
+  font-size: 1.5rem;
+  color: var(--color-primary);
+}
+
+.step h3 {
+  margin-bottom: var(--space-2);
+}
+
+.step p {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--fs-sm);
+}
+
+@media (min-width: 768px) {
+  .steps {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
+  }
+}
+
+
+/* ---------- Seller call to action ---------- */
+.seller-cta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: var(--space-6) var(--space-5);
+  border-radius: var(--radius-xl);
+  background: var(--color-primary);
+  color: var(--color-text-inverse);
+}
+
+.seller-cta h2 {
+  color: inherit;
+  margin-bottom: var(--space-2);
+}
+
+.seller-cta p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* White button on the blue panel */
+.seller-cta__btn {
+  --bs-btn-bg: var(--color-surface);
+  --bs-btn-color: var(--color-primary-hover);
+  --bs-btn-hover-bg: var(--color-primary-soft);
+  --bs-btn-hover-color: var(--color-primary-hover);
+  --bs-btn-active-bg: var(--color-primary-soft);
+  align-self: flex-start;
+}
+
+@media (min-width: 768px) {
+  .seller-cta {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-7);
+  }
+
+  .seller-cta__btn {
+    align-self: center;
+    flex-shrink: 0;
+  }
+}

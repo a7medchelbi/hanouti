@@ -1,0 +1,896 @@
+[
+  {
+    "id": "p1",
+    "shopId": "s1",
+    "name": "Jebba en lin brodée",
+    "description": "Jebba légère en lin, broderie au fil de soie sur le col et les manches. Coupe droite, se porte avec un jean ou un pantalon large.",
+    "price": 185,
+    "oldPrice": 220,
+    "images": [
+      "https://picsum.photos/seed/p1-1/600/750",
+      "https://picsum.photos/seed/p1-2/600/750",
+      "https://picsum.photos/seed/p1-3/600/750"
+    ],
+    "category": "vetements",
+    "variants": {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Blanc cassé",
+        "Sable"
+      ]
+    },
+    "stock": 6,
+    "createdAt": "2026-12-06T09:00:00.000Z"
+  },
+  {
+    "id": "p2",
+    "shopId": "s1",
+    "name": "Kaftan court en velours",
+    "description": "Kaftan court en velours, galon doré fait main. Idéal pour les fiançailles et les fêtes de l'Aïd.",
+    "price": 240,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p2-1/600/750",
+      "https://picsum.photos/seed/p2-2/600/750",
+      "https://picsum.photos/seed/p2-3/600/750"
+    ],
+    "category": "vetements",
+    "variants": {
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Bordeaux",
+        "Vert sapin"
+      ]
+    },
+    "stock": 4,
+    "createdAt": "2026-11-27T17:00:00.000Z"
+  },
+  {
+    "id": "p3",
+    "shopId": "s1",
+    "name": "Blouse brodée col tunisien",
+    "description": "Blouse en coton avec le col traditionnel tunisien brodé. Lavable en machine à 30 °C.",
+    "price": 89,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p3-1/600/750",
+      "https://picsum.photos/seed/p3-2/600/750",
+      "https://picsum.photos/seed/p3-3/600/750"
+    ],
+    "category": "vetements",
+    "variants": {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Blanc",
+        "Bleu ciel"
+      ]
+    },
+    "stock": 12,
+    "createdAt": "2026-11-19T01:00:00.000Z"
+  },
+  {
+    "id": "p4",
+    "shopId": "s1",
+    "name": "Fouta de plage en coton",
+    "description": "Fouta tissée sur métier traditionnel, 100 x 180 cm. Sèche vite, sert de serviette, de paréo ou de nappe.",
+    "price": 35,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p4-1/600/750",
+      "https://picsum.photos/seed/p4-2/600/750",
+      "https://picsum.photos/seed/p4-3/600/750"
+    ],
+    "category": "vetements",
+    "variants": {
+      "sizes": [],
+      "colors": [
+        "Rayé bleu",
+        "Rayé rose",
+        "Rayé vert"
+      ]
+    },
+    "stock": 30,
+    "createdAt": "2026-11-10T09:00:00.000Z"
+  },
+  {
+    "id": "p5",
+    "shopId": "s1",
+    "name": "Sefsari moderne en soie",
+    "description": "Une version légère du sefsari, en soie et coton, à porter comme une grande étole.",
+    "price": 160,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p5-1/600/750",
+      "https://picsum.photos/seed/p5-2/600/750",
+      "https://picsum.photos/seed/p5-3/600/750"
+    ],
+    "category": "vetements",
+    "variants": {
+      "sizes": [
+        "Taille unique"
+      ],
+      "colors": [
+        "Ivoire"
+      ]
+    },
+    "stock": 3,
+    "createdAt": "2026-11-01T17:00:00.000Z"
+  },
+  {
+    "id": "p6",
+    "shopId": "s2",
+    "name": "Veste en jean vintage",
+    "description": "Veste en jean des années 90, très bon état. Épaules : 46 cm, longueur : 64 cm.",
+    "price": 45,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p6-1/600/750",
+      "https://picsum.photos/seed/p6-2/600/750",
+      "https://picsum.photos/seed/p6-3/600/750"
+    ],
+    "category": "vetements",
+    "variants": {
+      "sizes": [
+        "M"
+      ],
+      "colors": [
+        "Bleu délavé"
+      ]
+    },
+    "stock": 1,
+    "createdAt": "2026-12-05T07:00:00.000Z"
+  },
+  {
+    "id": "p7",
+    "shopId": "s2",
+    "name": "Pull en laine torsadé",
+    "description": "Pull épais en laine, motif torsadé. Aucune bouloche, lavé et repassé.",
+    "price": 30,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p7-1/600/750",
+      "https://picsum.photos/seed/p7-2/600/750",
+      "https://picsum.photos/seed/p7-3/600/750"
+    ],
+    "category": "vetements",
+    "variants": {
+      "sizes": [
+        "L"
+      ],
+      "colors": [
+        "Écru"
+      ]
+    },
+    "stock": 1,
+    "createdAt": "2026-11-26T15:00:00.000Z"
+  },
+  {
+    "id": "p8",
+    "shopId": "s2",
+    "name": "Chemise en flanelle à carreaux",
+    "description": "Chemise en flanelle douce, coupe un peu ample. Parfaite en surchemise.",
+    "price": 25,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p8-1/600/750",
+      "https://picsum.photos/seed/p8-2/600/750",
+      "https://picsum.photos/seed/p8-3/600/750"
+    ],
+    "category": "vetements",
+    "variants": {
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "colors": [
+        "Rouge",
+        "Vert"
+      ]
+    },
+    "stock": 2,
+    "createdAt": "2026-11-17T23:00:00.000Z"
+  },
+  {
+    "id": "p9",
+    "shopId": "s2",
+    "name": "Blazer oversize années 90",
+    "description": "Blazer en laine mélangée, épaulettes légères. Se porte ouvert, manches retroussées.",
+    "price": 55,
+    "oldPrice": 70,
+    "images": [
+      "https://picsum.photos/seed/p9-1/600/750",
+      "https://picsum.photos/seed/p9-2/600/750",
+      "https://picsum.photos/seed/p9-3/600/750"
+    ],
+    "category": "vetements",
+    "variants": {
+      "sizes": [
+        "M"
+      ],
+      "colors": [
+        "Gris chiné"
+      ]
+    },
+    "stock": 1,
+    "createdAt": "2026-11-09T07:00:00.000Z"
+  },
+  {
+    "id": "p10",
+    "shopId": "s2",
+    "name": "Jean droit taille haute",
+    "description": "Jean droit en denim épais, taille haute. Tour de taille : 70 cm (36) et 74 cm (38).",
+    "price": 38,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p10-1/600/750",
+      "https://picsum.photos/seed/p10-2/600/750",
+      "https://picsum.photos/seed/p10-3/600/750"
+    ],
+    "category": "vetements",
+    "variants": {
+      "sizes": [
+        "36",
+        "38"
+      ],
+      "colors": [
+        "Bleu brut"
+      ]
+    },
+    "stock": 2,
+    "createdAt": "2026-10-31T15:00:00.000Z"
+  },
+  {
+    "id": "p11",
+    "shopId": "s3",
+    "name": "Makroudh aux dattes (1 kg)",
+    "description": "Makroudh de semoule fine fourré aux dattes deglet nour, frit puis trempé dans le miel. Recette de ma grand-mère.",
+    "price": 28,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p11-1/600/750",
+      "https://picsum.photos/seed/p11-2/600/750",
+      "https://picsum.photos/seed/p11-3/600/750"
+    ],
+    "category": "cuisine-maison",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 20,
+    "createdAt": "2026-12-04T05:00:00.000Z"
+  },
+  {
+    "id": "p12",
+    "shopId": "s3",
+    "name": "Baklawa aux pistaches (1 kg)",
+    "description": "Feuilles fines au beurre, pistaches et amandes, sirop parfumé à l'eau de fleur d'oranger.",
+    "price": 75,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p12-1/600/750",
+      "https://picsum.photos/seed/p12-2/600/750",
+      "https://picsum.photos/seed/p12-3/600/750"
+    ],
+    "category": "cuisine-maison",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 10,
+    "createdAt": "2026-11-25T13:00:00.000Z"
+  },
+  {
+    "id": "p13",
+    "shopId": "s3",
+    "name": "Kaak warka (1 kg)",
+    "description": "Couronnes de pâte fine fourrées à la pâte d'amande et à l'eau de rose. Se gardent deux semaines dans une boîte.",
+    "price": 60,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p13-1/600/750",
+      "https://picsum.photos/seed/p13-2/600/750",
+      "https://picsum.photos/seed/p13-3/600/750"
+    ],
+    "category": "cuisine-maison",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 8,
+    "createdAt": "2026-11-16T21:00:00.000Z"
+  },
+  {
+    "id": "p14",
+    "shopId": "s3",
+    "name": "Ghraiba au pois chiche (500 g)",
+    "description": "Ghraiba fondante à la farine de pois chiches grillés. Sans œufs.",
+    "price": 18,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p14-1/600/750",
+      "https://picsum.photos/seed/p14-2/600/750",
+      "https://picsum.photos/seed/p14-3/600/750"
+    ],
+    "category": "cuisine-maison",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 25,
+    "createdAt": "2026-11-08T05:00:00.000Z"
+  },
+  {
+    "id": "p15",
+    "shopId": "s3",
+    "name": "Assortiment pour fêtes (40 pièces)",
+    "description": "Boîte de 40 pièces : makroudh, baklawa, kaak warka et ghraiba. Parfait pour une fête ou un cadeau.",
+    "price": 95,
+    "oldPrice": 110,
+    "images": [
+      "https://picsum.photos/seed/p15-1/600/750",
+      "https://picsum.photos/seed/p15-2/600/750",
+      "https://picsum.photos/seed/p15-3/600/750"
+    ],
+    "category": "cuisine-maison",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 6,
+    "createdAt": "2026-10-30T13:00:00.000Z"
+  },
+  {
+    "id": "p16",
+    "shopId": "s4",
+    "name": "Harissa traditionnelle (350 g)",
+    "description": "Piments séchés au soleil, ail, carvi et coriandre, pilés à la main. Couverte d'huile d'olive. Très piquante.",
+    "price": 12,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p16-1/600/750",
+      "https://picsum.photos/seed/p16-2/600/750",
+      "https://picsum.photos/seed/p16-3/600/750"
+    ],
+    "category": "cuisine-maison",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 40,
+    "createdAt": "2026-12-03T03:00:00.000Z"
+  },
+  {
+    "id": "p17",
+    "shopId": "s4",
+    "name": "Bsissa orge et fenugrec (1 kg)",
+    "description": "Mélange de céréales grillées et moulues, prêt à mélanger avec de l'huile d'olive et des dattes au petit-déjeuner.",
+    "price": 22,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p17-1/600/750",
+      "https://picsum.photos/seed/p17-2/600/750",
+      "https://picsum.photos/seed/p17-3/600/750"
+    ],
+    "category": "cuisine-maison",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 15,
+    "createdAt": "2026-11-24T11:00:00.000Z"
+  },
+  {
+    "id": "p18",
+    "shopId": "s4",
+    "name": "Mloukhia en poudre (500 g)",
+    "description": "Feuilles de corète séchées et moulues finement. Assez pour deux grandes marmites.",
+    "price": 26,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p18-1/600/750",
+      "https://picsum.photos/seed/p18-2/600/750",
+      "https://picsum.photos/seed/p18-3/600/750"
+    ],
+    "category": "cuisine-maison",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 18,
+    "createdAt": "2026-11-15T19:00:00.000Z"
+  },
+  {
+    "id": "p19",
+    "shopId": "s4",
+    "name": "Couscous au poisson (pour 4)",
+    "description": "Couscous au mérou et légumes de saison, préparé le jeudi. À récupérer le jeudi soir, en barquette à réchauffer.",
+    "price": 55,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p19-1/600/750",
+      "https://picsum.photos/seed/p19-2/600/750",
+      "https://picsum.photos/seed/p19-3/600/750"
+    ],
+    "category": "cuisine-maison",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 5,
+    "createdAt": "2026-11-07T03:00:00.000Z"
+  },
+  {
+    "id": "p20",
+    "shopId": "s4",
+    "name": "Briks à l'œuf surgelées (x12)",
+    "description": "Feuilles de malsouka garnies thon, câpres et persil. Il suffit d'ajouter l'œuf et de frire.",
+    "price": 18,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p20-1/600/750",
+      "https://picsum.photos/seed/p20-2/600/750",
+      "https://picsum.photos/seed/p20-3/600/750"
+    ],
+    "category": "cuisine-maison",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 20,
+    "createdAt": "2026-10-29T11:00:00.000Z"
+  },
+  {
+    "id": "p21",
+    "shopId": "s5",
+    "name": "Huile de figue de barbarie (15 ml)",
+    "description": "Huile pure de pépins de figue de barbarie, pressée à froid à Kasserine. Quelques gouttes le soir sur le visage.",
+    "price": 65,
+    "oldPrice": 75,
+    "images": [
+      "https://picsum.photos/seed/p21-1/600/750",
+      "https://picsum.photos/seed/p21-2/600/750",
+      "https://picsum.photos/seed/p21-3/600/750"
+    ],
+    "category": "cosmetiques",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 14,
+    "createdAt": "2026-12-02T01:00:00.000Z"
+  },
+  {
+    "id": "p22",
+    "shopId": "s5",
+    "name": "Savon olive et laurier",
+    "description": "Savon saponifié à froid, 72 % d'huile d'olive tunisienne et 8 % d'huile de laurier. Pour peaux sensibles.",
+    "price": 9,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p22-1/600/750",
+      "https://picsum.photos/seed/p22-2/600/750",
+      "https://picsum.photos/seed/p22-3/600/750"
+    ],
+    "category": "cosmetiques",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 50,
+    "createdAt": "2026-11-23T09:00:00.000Z"
+  },
+  {
+    "id": "p23",
+    "shopId": "s5",
+    "name": "Eau de rose distillée (250 ml)",
+    "description": "Eau florale distillée artisanalement. Tonique pour le visage ou parfum léger pour les pâtisseries.",
+    "price": 14,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p23-1/600/750",
+      "https://picsum.photos/seed/p23-2/600/750",
+      "https://picsum.photos/seed/p23-3/600/750"
+    ],
+    "category": "cosmetiques",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 30,
+    "createdAt": "2026-11-14T17:00:00.000Z"
+  },
+  {
+    "id": "p24",
+    "shopId": "s5",
+    "name": "Ghassoul à la rose (200 g)",
+    "description": "Argile lavante mélangée à des pétales de rose moulus. Masque visage ou shampoing doux.",
+    "price": 16,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p24-1/600/750",
+      "https://picsum.photos/seed/p24-2/600/750",
+      "https://picsum.photos/seed/p24-3/600/750"
+    ],
+    "category": "cosmetiques",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 22,
+    "createdAt": "2026-11-06T01:00:00.000Z"
+  },
+  {
+    "id": "p25",
+    "shopId": "s5",
+    "name": "Baume à lèvres à la cire d'abeille",
+    "description": "Cire d'abeille de Tunisie, huile d'olive et beurre de karité. Tube de 5 g.",
+    "price": 8,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p25-1/600/750",
+      "https://picsum.photos/seed/p25-2/600/750",
+      "https://picsum.photos/seed/p25-3/600/750"
+    ],
+    "category": "cosmetiques",
+    "variants": {
+      "sizes": [],
+      "colors": [
+        "Nature",
+        "Teinté rose"
+      ]
+    },
+    "stock": 60,
+    "createdAt": "2026-10-28T09:00:00.000Z"
+  },
+  {
+    "id": "p26",
+    "shopId": "s6",
+    "name": "Panier en alfa à anses en cuir",
+    "description": "Panier tressé à la main en alfa, anses en cuir cousues. 40 x 30 cm, pour le marché ou la plage.",
+    "price": 48,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p26-1/600/750",
+      "https://picsum.photos/seed/p26-2/600/750",
+      "https://picsum.photos/seed/p26-3/600/750"
+    ],
+    "category": "fait-main",
+    "variants": {
+      "sizes": [],
+      "colors": [
+        "Naturel",
+        "Naturel et noir"
+      ]
+    },
+    "stock": 9,
+    "createdAt": "2026-11-30T23:00:00.000Z"
+  },
+  {
+    "id": "p27",
+    "shopId": "s6",
+    "name": "Set de 2 bols en céramique de Nabeul",
+    "description": "Bols peints à la main, diamètre 14 cm. Passent au lave-vaisselle mais pas au micro-ondes.",
+    "price": 38,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p27-1/600/750",
+      "https://picsum.photos/seed/p27-2/600/750",
+      "https://picsum.photos/seed/p27-3/600/750"
+    ],
+    "category": "fait-main",
+    "variants": {
+      "sizes": [],
+      "colors": [
+        "Bleu",
+        "Vert",
+        "Jaune"
+      ]
+    },
+    "stock": 15,
+    "createdAt": "2026-11-22T07:00:00.000Z"
+  },
+  {
+    "id": "p28",
+    "shopId": "s6",
+    "name": "Bougie parfumée au jasmin",
+    "description": "Cire de soja coulée dans un pot en terre cuite de Nabeul. Environ 35 heures de combustion.",
+    "price": 24,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p28-1/600/750",
+      "https://picsum.photos/seed/p28-2/600/750",
+      "https://picsum.photos/seed/p28-3/600/750"
+    ],
+    "category": "fait-main",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 25,
+    "createdAt": "2026-11-13T15:00:00.000Z"
+  },
+  {
+    "id": "p29",
+    "shopId": "s6",
+    "name": "Suspension en alfa",
+    "description": "Abat-jour tressé en alfa, livré avec son fil et sa douille. Donne une lumière chaude et des ombres tressées au plafond.",
+    "price": 85,
+    "oldPrice": 99,
+    "images": [
+      "https://picsum.photos/seed/p29-1/600/750",
+      "https://picsum.photos/seed/p29-2/600/750",
+      "https://picsum.photos/seed/p29-3/600/750"
+    ],
+    "category": "fait-main",
+    "variants": {
+      "sizes": [
+        "Ø 40 cm",
+        "Ø 60 cm"
+      ],
+      "colors": []
+    },
+    "stock": 5,
+    "createdAt": "2026-11-04T23:00:00.000Z"
+  },
+  {
+    "id": "p30",
+    "shopId": "s6",
+    "name": "Tapis kilim fait main (60 x 90 cm)",
+    "description": "Kilim tissé en laine par des artisanes de Kairouan. Motifs géométriques traditionnels.",
+    "price": 120,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p30-1/600/750",
+      "https://picsum.photos/seed/p30-2/600/750",
+      "https://picsum.photos/seed/p30-3/600/750"
+    ],
+    "category": "fait-main",
+    "variants": {
+      "sizes": [],
+      "colors": [
+        "Rouge et ocre",
+        "Bleu et blanc"
+      ]
+    },
+    "stock": 4,
+    "createdAt": "2026-10-27T07:00:00.000Z"
+  },
+  {
+    "id": "p31",
+    "shopId": "s7",
+    "name": "Pendentif khomsa en argent",
+    "description": "Khomsa ciselée en argent 925, chaîne de 45 cm incluse. Livrée dans une pochette en tissu.",
+    "price": 70,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p31-1/600/750",
+      "https://picsum.photos/seed/p31-2/600/750",
+      "https://picsum.photos/seed/p31-3/600/750"
+    ],
+    "category": "bijoux",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 10,
+    "createdAt": "2026-11-29T21:00:00.000Z"
+  },
+  {
+    "id": "p32",
+    "shopId": "s7",
+    "name": "Boucles d'oreilles berbères",
+    "description": "Pendants en argent 925 avec motifs berbères gravés. Légères, 4 cm de long.",
+    "price": 55,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p32-1/600/750",
+      "https://picsum.photos/seed/p32-2/600/750",
+      "https://picsum.photos/seed/p32-3/600/750"
+    ],
+    "category": "bijoux",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 8,
+    "createdAt": "2026-11-21T05:00:00.000Z"
+  },
+  {
+    "id": "p33",
+    "shopId": "s7",
+    "name": "Bague fine motif poisson",
+    "description": "Bague fine en argent 925 avec le poisson, symbole de chance à Djerba.",
+    "price": 42,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p33-1/600/750",
+      "https://picsum.photos/seed/p33-2/600/750",
+      "https://picsum.photos/seed/p33-3/600/750"
+    ],
+    "category": "bijoux",
+    "variants": {
+      "sizes": [
+        "52",
+        "54",
+        "56",
+        "58"
+      ],
+      "colors": []
+    },
+    "stock": 12,
+    "createdAt": "2026-11-12T13:00:00.000Z"
+  },
+  {
+    "id": "p34",
+    "shopId": "s7",
+    "name": "Bracelet manchette gravé",
+    "description": "Manchette ouverte en argent 925 gravée à la main, s'ajuste à tous les poignets.",
+    "price": 95,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p34-1/600/750",
+      "https://picsum.photos/seed/p34-2/600/750",
+      "https://picsum.photos/seed/p34-3/600/750"
+    ],
+    "category": "bijoux",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 5,
+    "createdAt": "2026-11-03T21:00:00.000Z"
+  },
+  {
+    "id": "p35",
+    "shopId": "s7",
+    "name": "Collier fibule (khlel)",
+    "description": "Fibule traditionnelle djerbienne en argent, montée en collier sur un cordon réglable.",
+    "price": 130,
+    "oldPrice": 150,
+    "images": [
+      "https://picsum.photos/seed/p35-1/600/750",
+      "https://picsum.photos/seed/p35-2/600/750",
+      "https://picsum.photos/seed/p35-3/600/750"
+    ],
+    "category": "bijoux",
+    "variants": {
+      "sizes": [],
+      "colors": []
+    },
+    "stock": 3,
+    "createdAt": "2026-10-26T05:00:00.000Z"
+  },
+  {
+    "id": "p36",
+    "shopId": "s8",
+    "name": "Sac cabas en cuir",
+    "description": "Grand cabas en cuir de vachette tunisien, doublure en coton, poche intérieure zippée. 38 x 30 x 14 cm.",
+    "price": 135,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p36-1/600/750",
+      "https://picsum.photos/seed/p36-2/600/750",
+      "https://picsum.photos/seed/p36-3/600/750"
+    ],
+    "category": "accessoires",
+    "variants": {
+      "sizes": [],
+      "colors": [
+        "Camel",
+        "Noir"
+      ]
+    },
+    "stock": 6,
+    "createdAt": "2026-11-28T19:00:00.000Z"
+  },
+  {
+    "id": "p37",
+    "shopId": "s8",
+    "name": "Pochette en tissu margoum",
+    "description": "Pochette zippée taillée dans un tissu margoum tissé à Gafsa. Doublée, 25 x 16 cm.",
+    "price": 39,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p37-1/600/750",
+      "https://picsum.photos/seed/p37-2/600/750",
+      "https://picsum.photos/seed/p37-3/600/750"
+    ],
+    "category": "accessoires",
+    "variants": {
+      "sizes": [],
+      "colors": [
+        "Rouge",
+        "Bleu nuit"
+      ]
+    },
+    "stock": 10,
+    "createdAt": "2026-11-20T03:00:00.000Z"
+  },
+  {
+    "id": "p38",
+    "shopId": "s8",
+    "name": "Chéchia rouge traditionnelle",
+    "description": "Chéchia en laine feutrée, fabriquée dans un atelier du souk des Chaouachia à Tunis.",
+    "price": 35,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p38-1/600/750",
+      "https://picsum.photos/seed/p38-2/600/750",
+      "https://picsum.photos/seed/p38-3/600/750"
+    ],
+    "category": "accessoires",
+    "variants": {
+      "sizes": [
+        "56",
+        "57",
+        "58"
+      ],
+      "colors": [
+        "Rouge"
+      ]
+    },
+    "stock": 14,
+    "createdAt": "2026-11-11T11:00:00.000Z"
+  },
+  {
+    "id": "p39",
+    "shopId": "s8",
+    "name": "Foulard en soie imprimé",
+    "description": "Carré de soie 70 x 70 cm imprimé de motifs de faïence tunisienne.",
+    "price": 45,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p39-1/600/750",
+      "https://picsum.photos/seed/p39-2/600/750",
+      "https://picsum.photos/seed/p39-3/600/750"
+    ],
+    "category": "accessoires",
+    "variants": {
+      "sizes": [],
+      "colors": [
+        "Bleu",
+        "Ocre"
+      ]
+    },
+    "stock": 9,
+    "createdAt": "2026-11-02T19:00:00.000Z"
+  },
+  {
+    "id": "p40",
+    "shopId": "s8",
+    "name": "Porte-cartes en cuir",
+    "description": "Porte-cartes fin, 4 emplacements. Cuir tanné végétal, cousu main.",
+    "price": 25,
+    "oldPrice": null,
+    "images": [
+      "https://picsum.photos/seed/p40-1/600/750",
+      "https://picsum.photos/seed/p40-2/600/750",
+      "https://picsum.photos/seed/p40-3/600/750"
+    ],
+    "category": "accessoires",
+    "variants": {
+      "sizes": [],
+      "colors": [
+        "Camel",
+        "Noir",
+        "Vert"
+      ]
+    },
+    "stock": 20,
+    "createdAt": "2026-10-25T03:00:00.000Z"
+  }
+]

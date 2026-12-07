@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Créer un compte | [PROJECT_NAME]</title>
+  <meta name="description" content="Créez un compte client, ou ouvrez gratuitement votre boutique en ligne.">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&display=swap">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/pages/auth.css">
+</head>
+<body data-page="register">
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <div id="site-header"></div>
+
+  <main id="main" class="container">
+    <div class="auth-wrap">
+      <div class="auth-card">
+        <h1 class="h2">Créer un compte</h1>
+        <p class="text-muted">Gratuit, en une minute.</p>
+
+        <div class="alert alert-danger" role="alert" id="form-error" hidden></div>
+
+        <form id="register-form" novalidate>
+          <!-- Role: two radio buttons shown as cards -->
+          <fieldset class="mb-4">
+            <legend class="form-label">Je veux…</legend>
+            <div class="role-options">
+              <input class="btn-check" type="radio" name="role" id="role-customer" value="customer" checked>
+              <label class="role-card" for="role-customer">
+                <i class="bi bi-bag-heart" aria-hidden="true"></i>
+                <strong>Acheter</strong>
+                <span>Commander auprès des boutiques</span>
+              </label>
+
+              <input class="btn-check" type="radio" name="role" id="role-seller" value="seller">
+              <label class="role-card" for="role-seller">
+                <i class="bi bi-shop" aria-hidden="true"></i>
+                <strong>Vendre</strong>
+                <span>Ouvrir ma boutique gratuitement</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <!-- Only for sellers (shown by JS) -->
+          <div id="seller-fields" hidden>
+            <div class="mb-3">
+              <label class="form-label" for="shop-name">Nom de la boutique</label>
+              <input class="form-control" id="shop-name" type="text" autocomplete="organization" maxlength="40"
+                     aria-describedby="shop-name-error">
+              <div class="invalid-feedback" id="shop-name-error">Entrez le nom de votre boutique.</div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="shop-category">Catégorie</label>
+              <select class="form-select" id="shop-category" aria-describedby="shop-category-error">
+                <option value="">Choisissez une catégorie</option>
+              </select>
+              <div class="invalid-feedback" id="shop-category-error">Choisissez ce que vous vendez.</div>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label" for="name">Nom complet</label>
+            <input class="form-control" id="name" type="text" autocomplete="name" required aria-describedby="name-error">
+            <div class="invalid-feedback" id="name-error">Entrez votre nom.</div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label" for="email">E-mail</label>
+            <input class="form-control" id="email" type="email" autocomplete="email" required aria-describedby="email-error">
+            <div class="invalid-feedback" id="email-error">Entrez une adresse e-mail valide, par exemple nom@exemple.tn.</div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label" for="phone">Téléphone (WhatsApp) <span class="text-muted fw-normal" id="phone-optional">(facultatif)</span></label>
+            <input class="form-control" id="phone" type="tel" inputmode="tel" autocomplete="tel-national"
+                   placeholder="Ex. : 22 123 456" aria-describedby="phone-help phone-error">
+            <div class="form-text" id="phone-help">Les commandes de vos clients arriveront sur ce numéro.</div>
+            <div class="invalid-feedback" id="phone-error">Entrez un numéro tunisien à 8 chiffres, par exemple 22 123 456.</div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label" for="city">Ville <span class="text-muted fw-normal" id="city-optional">(facultatif)</span></label>
+            <input class="form-control" id="city" type="text" list="city-list" autocomplete="address-level2"
+                   aria-describedby="city-error">
+            <datalist id="city-list"></datalist>
+            <div class="invalid-feedback" id="city-error">Entrez la ville de votre boutique.</div>
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label" for="password">Mot de passe</label>
+            <div class="input-group has-validation">
+              <input class="form-control" id="password" type="password" autocomplete="new-password" required
+                     minlength="8" aria-describedby="password-help password-error">
+              <button class="btn btn-outline-secondary password-toggle" type="button" data-toggle-password="password"
+                      aria-label="Afficher le mot de passe" aria-pressed="false">
+                <i class="bi bi-eye" aria-hidden="true"></i>
+              </button>
+              <div class="invalid-feedback" id="password-error">Le mot de passe doit faire au moins 8 caractères.</div>
+            </div>
+            <div class="form-text" id="password-help">8 caractères minimum.</div>
+          </div>
+
+          <button class="btn btn-primary btn-lg w-100" type="submit" id="submit-btn">Créer mon compte</button>
+        </form>
+
+        <p class="auth-switch">Déjà un compte ? <a href="login.html">Se connecter</a></p>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script type="module" src="js/pages/register.js"></script>
+</body>
+</html>

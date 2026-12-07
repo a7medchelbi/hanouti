@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Espace vendeur | [PROJECT_NAME]</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&display=swap">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/pages/dashboard.css">
+</head>
+<body data-page="dashboard">
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <div id="site-header"></div>
+
+  <main id="main" class="container">
+    <!-- Loading / "sellers only" message -->
+    <div id="dash-message" aria-busy="true">
+      <div class="skeleton mt-5" style="height: 120px; border-radius: var(--radius-md)"></div>
+    </div>
+
+    <div id="dashboard" hidden>
+      <!-- ========== Header ========== -->
+      <header class="dash-header">
+        <div class="dash-header__shop">
+          <span id="dash-logo"></span>
+          <div>
+            <p class="small text-muted mb-0">Espace vendeur</p>
+            <h1 class="dash-header__title" id="dash-shop-name"></h1>
+          </div>
+        </div>
+        <a class="btn btn-outline-primary" id="view-shop-link" href="shops.html">
+          <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Voir ma boutique
+        </a>
+      </header>
+
+      <!-- Checklist shown while the shop is incomplete -->
+      <div id="onboarding"></div>
+
+      <!-- Key numbers -->
+      <div class="dash-stats" id="dash-stats"></div>
+
+      <!-- ========== Tabs (Bootstrap "nav-underline" + tab plugin) ========== -->
+      <ul class="nav nav-underline dash-tabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="tab-orders" type="button" role="tab" data-bs-toggle="tab"
+                  data-bs-target="#pane-orders" data-hash="orders" aria-controls="pane-orders" aria-selected="true">
+            Commandes <span class="badge rounded-pill text-bg-primary" id="new-orders-badge" hidden></span>
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-products" type="button" role="tab" data-bs-toggle="tab"
+                  data-bs-target="#pane-products" data-hash="products" aria-controls="pane-products" aria-selected="false">
+            Produits
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-shop" type="button" role="tab" data-bs-toggle="tab"
+                  data-bs-target="#pane-shop" data-hash="shop" aria-controls="pane-shop" aria-selected="false">
+            Ma boutique
+          </button>
+        </li>
+      </ul>
+
+      <div class="tab-content">
+        <!-- Orders -->
+        <section class="tab-pane fade show active" id="pane-orders" role="tabpanel" aria-labelledby="tab-orders" tabindex="0">
+          <!-- Hidden heading: keeps the h1 > h2 > h3 order for screen readers -->
+          <h2 class="visually-hidden">Commandes reçues</h2>
+          <div class="chip-row mb-3" id="order-filters" role="group" aria-label="Filtrer les commandes"></div>
+          <div id="orders-list"></div>
+        </section>
+
+        <!-- Products -->
+        <section class="tab-pane fade" id="pane-products" role="tabpanel" aria-labelledby="tab-products" tabindex="0">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-3">
+            <p class="text-muted mb-0" id="products-count"></p>
+            <button class="btn btn-primary" type="button" id="add-product-btn">
+              <i class="bi bi-plus-lg" aria-hidden="true"></i> Ajouter un produit
+            </button>
+          </div>
+          <div id="products-list"></div>
+        </section>
+
+        <!-- Shop settings -->
+        <section class="tab-pane fade" id="pane-shop" role="tabpanel" aria-labelledby="tab-shop" tabindex="0">
+          <form id="shop-form" class="dash-form" novalidate>
+            <fieldset class="dash-fieldset">
+              <legend>Images</legend>
+              <div class="row g-4">
+                <div class="col-12 col-md-4">
+                  <p class="form-label mb-2" id="logo-label">Logo</p>
+                  <div class="image-single is-logo" id="logo-preview"></div>
+                  <div class="d-flex gap-2 mt-2">
+                    <input class="visually-hidden" type="file" id="logo-input" accept="image/*" aria-labelledby="logo-label logo-btn">
+                    <label class="btn btn-outline-primary btn-sm" for="logo-input" id="logo-btn">Choisir une image</label>
+                    <button class="btn btn-ghost btn-sm" type="button" data-remove-image="logo">Retirer</button>
+                  </div>
+                </div>
+                <div class="col-12 col-md-8">
+                  <p class="form-label mb-2" id="cover-label">Image de couverture</p>
+                  <div class="image-single is-cover" id="cover-preview"></div>
+                  <div class="d-flex gap-2 mt-2">
+                    <input class="visually-hidden" type="file" id="cover-input" accept="image/*" aria-labelledby="cover-label cover-btn">
+                    <label class="btn btn-outline-primary btn-sm" for="cover-input" id="cover-btn">Choisir une image</label>
+                    <button class="btn btn-ghost btn-sm" type="button" data-remove-image="cover">Retirer</button>
+                  </div>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="dash-fieldset">
+              <legend>Informations</legend>
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label class="form-label" for="shop-name">Nom de la boutique</label>
+                  <input class="form-control" id="shop-name" type="text" maxlength="40" aria-describedby="shop-name-error">
+                  <div class="invalid-feedback" id="shop-name-error">Entrez le nom de votre boutique.</div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label" for="shop-category">Catégorie</label>
+                  <select class="form-select" id="shop-category" aria-describedby="shop-category-error">
+                    <option value="">Choisissez une catégorie</option>
+                  </select>
+                  <div class="invalid-feedback" id="shop-category-error">Choisissez ce que vous vendez.</div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label" for="shop-city">Ville</label>
+                  <input class="form-control" id="shop-city" type="text" list="city-list" aria-describedby="shop-city-error">
+                  <datalist id="city-list"></datalist>
+                  <div class="invalid-feedback" id="shop-city-error">Entrez la ville de votre boutique.</div>
+                </div>
+                <div class="col-12 col-md-6">
+                  <label class="form-label" for="shop-whatsapp">Numéro WhatsApp</label>
+                  <input class="form-control" id="shop-whatsapp" type="tel" inputmode="tel" placeholder="Ex. : 22 123 456"
+                         aria-describedby="shop-whatsapp-help shop-whatsapp-error">
+                  <div class="form-text" id="shop-whatsapp-help">Les commandes arrivent sur ce numéro.</div>
+                  <div class="invalid-feedback" id="shop-whatsapp-error">Entrez un numéro tunisien à 8 chiffres.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="shop-bio">Présentation</label>
+                  <textarea class="form-control" id="shop-bio" rows="3" maxlength="300" aria-describedby="shop-bio-count"
+                            placeholder="Ce que vous vendez, comment c'est fabriqué, depuis quand…"></textarea>
+                  <div class="form-text text-end" id="shop-bio-count" aria-live="polite"></div>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="dash-fieldset">
+              <legend>Réseaux sociaux</legend>
+              <div class="row g-3">
+                <div class="col-12 col-md-4">
+                  <label class="form-label" for="shop-instagram">Instagram</label>
+                  <div class="input-group"><span class="input-group-text">@</span>
+                    <input class="form-control" id="shop-instagram" type="text" autocapitalize="off"></div>
+                </div>
+                <div class="col-12 col-md-4">
+                  <label class="form-label" for="shop-facebook">Facebook</label>
+                  <div class="input-group"><span class="input-group-text">@</span>
+                    <input class="form-control" id="shop-facebook" type="text" autocapitalize="off"></div>
+                </div>
+                <div class="col-12 col-md-4">
+                  <label class="form-label" for="shop-tiktok">TikTok</label>
+                  <div class="input-group"><span class="input-group-text">@</span>
+                    <input class="form-control" id="shop-tiktok" type="text" autocapitalize="off"></div>
+                </div>
+              </div>
+              <p class="form-text mb-0 mt-2">Vous pouvez coller le lien de votre page, le nom du compte est extrait automatiquement.</p>
+            </fieldset>
+
+            <fieldset class="dash-fieldset">
+              <legend>Livraison</legend>
+              <div class="form-check form-switch mb-3">
+                <input class="form-check-input" type="checkbox" role="switch" id="shop-delivery">
+                <label class="form-check-label" for="shop-delivery">Je livre mes commandes</label>
+              </div>
+              <div class="row g-3" id="delivery-fields">
+                <div class="col-12 col-md-4">
+                  <label class="form-label" for="shop-fee">Frais de livraison (DT)</label>
+                  <input class="form-control" id="shop-fee" type="number" min="0" step="0.5" inputmode="decimal"
+                         aria-describedby="shop-fee-error">
+                  <div class="invalid-feedback" id="shop-fee-error">Entrez un montant (0 si gratuit).</div>
+                </div>
+                <div class="col-12 col-md-8">
+                  <label class="form-label" for="shop-zones">Zones de livraison</label>
+                  <input class="form-control" id="shop-zones" type="text" maxlength="80" placeholder="Ex. : Toute la Tunisie">
+                </div>
+              </div>
+              <p class="form-text mb-0" id="pickup-help">Sans livraison, vos clients viennent récupérer leur commande à votre adresse.</p>
+            </fieldset>
+
+            <div class="dash-form__actions">
+              <button class="btn btn-primary btn-lg" type="submit" id="shop-save-btn">Enregistrer les modifications</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </div>
+
+    <!-- ========== Modal: add / edit a product ========== -->
+    <div class="modal fade" id="product-modal" tabindex="-1" aria-labelledby="product-modal-title" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-scrollable modal-fullscreen-sm-down">
+        <form class="modal-content" id="product-form" novalidate>
+          <div class="modal-header">
+            <h2 class="modal-title h3" id="product-modal-title">Ajouter un produit</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+          </div>
+
+          <div class="modal-body">
+            <p class="form-label mb-2" id="photos-label">Photos <span class="text-muted fw-normal">(4 maximum, la première est la photo principale)</span></p>
+            <div class="image-picker" id="product-images"></div>
+
+            <div class="row g-3 mt-1">
+              <div class="col-12">
+                <label class="form-label" for="product-name">Nom du produit</label>
+                <input class="form-control" id="product-name" type="text" maxlength="80" aria-describedby="product-name-error">
+                <div class="invalid-feedback" id="product-name-error">Entrez le nom du produit.</div>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="product-description">Description</label>
+                <textarea class="form-control" id="product-description" rows="3" maxlength="600"
+                          placeholder="Matière, dimensions, conseils d'entretien, délai de préparation…"></textarea>
+              </div>
+              <div class="col-6 col-md-4">
+                <label class="form-label" for="product-price">Prix (DT)</label>
+                <input class="form-control" id="product-price" type="number" min="0" step="0.5" inputmode="decimal"
+                       aria-describedby="product-price-error">
+                <div class="invalid-feedback" id="product-price-error">Entrez un prix supérieur à 0.</div>
+              </div>
+              <div class="col-6 col-md-4">
+                <label class="form-label" for="product-old-price">Ancien prix <span class="text-muted fw-normal">(promo)</span></label>
+                <input class="form-control" id="product-old-price" type="number" min="0" step="0.5" inputmode="decimal"
+                       aria-describedby="product-old-price-error">
+                <div class="invalid-feedback" id="product-old-price-error">L'ancien prix doit être plus élevé que le prix.</div>
+              </div>
+              <div class="col-6 col-md-4">
+                <label class="form-label" for="product-stock">Stock</label>
+                <input class="form-control" id="product-stock" type="number" min="0" step="1" inputmode="numeric"
+                       aria-describedby="product-stock-error">
+                <div class="invalid-feedback" id="product-stock-error">Entrez un nombre entier (0 si épuisé).</div>
+              </div>
+              <div class="col-6 col-md-4">
+                <label class="form-label" for="product-category">Catégorie</label>
+                <select class="form-select" id="product-category"></select>
+              </div>
+              <div class="col-12 col-md-4">
+                <label class="form-label" for="product-sizes">Tailles</label>
+                <input class="form-control" id="product-sizes" type="text" placeholder="Ex. : S, M, L" aria-describedby="variants-help">
+              </div>
+              <div class="col-12 col-md-4">
+                <label class="form-label" for="product-colors">Couleurs</label>
+                <input class="form-control" id="product-colors" type="text" placeholder="Ex. : Noir, Camel" aria-describedby="variants-help">
+              </div>
+              <div class="col-12">
+                <p class="form-text mb-0" id="variants-help">Séparez les choix par des virgules. Laissez vide si le produit n'a pas de taille ou de couleur.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-footer">
+            <button type="button" class="btn btn-ghost" data-bs-dismiss="modal">Annuler</button>
+            <button type="submit" class="btn btn-primary" id="product-save-btn">Enregistrer</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- ========== Modal: confirm delete ========== -->
+    <div class="modal fade" id="delete-modal" tabindex="-1" aria-labelledby="delete-modal-title" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body">
+            <h2 class="h3" id="delete-modal-title">Supprimer ce produit ?</h2>
+            <p class="mb-0" id="delete-modal-text"></p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-ghost" data-bs-dismiss="modal">Annuler</button>
+            <button type="button" class="btn btn-danger" id="confirm-delete-btn">Supprimer</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script type="module" src="js/pages/dashboard.js"></script>
+</body>
+</html>

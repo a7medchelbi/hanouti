@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Charte graphique | [PROJECT_NAME]</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&display=swap">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/pages/styleguide.css">
+</head>
+<body data-page="styleguide">
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <div id="site-header"></div>
+
+  <main id="main" class="container">
+    <!-- Dev-only page: shows every token and component in one place. Not linked in the menu. -->
+    <header class="sg-intro">
+      <h1>Charte graphique</h1>
+      <p class="text-muted">Page de développement. Toutes les couleurs, tailles et composants viennent de <code>css/variables.css</code> : modifiez ce fichier pour suivre la maquette Figma.</p>
+      <div class="d-flex flex-wrap gap-2 align-items-center">
+        <button class="btn btn-outline-primary btn-sm" type="button" id="reset-data">
+          <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Réinitialiser les données de démo
+        </button>
+        <span class="text-muted small" id="api-summary">Chargement des données…</span>
+      </div>
+    </header>
+
+    <!-- Colors -->
+    <section class="sg-section" aria-labelledby="sg-colors">
+      <h2 id="sg-colors">Couleurs</h2>
+      <div class="sg-swatches" id="swatches"></div>
+    </section>
+
+    <!-- Typography -->
+    <section class="sg-section" aria-labelledby="sg-type">
+      <h2 id="sg-type">Typographie</h2>
+      <p class="text-muted small">Titres : Bricolage Grotesque. Texte : Instrument Sans.</p>
+      <div class="sg-panel">
+        <p class="h1">Les petites boutiques, au même endroit</p>
+        <p class="h2">Boutiques à la une</p>
+        <p class="h3">Jebba en lin brodée</p>
+        <p>Texte courant : jebbas, kaftans et blouses brodées à la main, coupés pour être portés au quotidien. Commandez directement sur WhatsApp, chaque boutique livre séparément.</p>
+        <p class="small text-muted mb-2">Texte secondaire : Tunis, livraison dans toute la Tunisie.</p>
+        <p class="mb-0"><span class="price">185 DT</span><s class="price-old">220 DT</s></p>
+      </div>
+    </section>
+
+    <!-- Buttons -->
+    <section class="sg-section" aria-labelledby="sg-buttons">
+      <h2 id="sg-buttons">Boutons</h2>
+      <div class="sg-panel d-flex flex-wrap gap-2 align-items-center">
+        <button class="btn btn-primary" type="button">Ajouter au panier</button>
+        <button class="btn btn-outline-primary" type="button">Voir la boutique</button>
+        <button class="btn btn-whatsapp" type="button"><i class="bi bi-whatsapp" aria-hidden="true"></i> Commander sur WhatsApp</button>
+        <button class="btn btn-ghost" type="button">Annuler</button>
+        <button class="btn btn-danger" type="button">Supprimer</button>
+        <button class="btn btn-primary" type="button" disabled>Désactivé</button>
+        <button class="btn btn-primary btn-sm" type="button">Petit</button>
+        <button class="btn btn-primary btn-lg" type="button">Grand</button>
+        <button class="btn btn-ghost btn-icon" type="button" aria-label="Favori"><i class="bi bi-heart" aria-hidden="true"></i></button>
+      </div>
+    </section>
+
+    <!-- Forms -->
+    <section class="sg-section" aria-labelledby="sg-forms">
+      <h2 id="sg-forms">Formulaires</h2>
+      <form class="sg-panel" novalidate onsubmit="return false">
+       <div class="row g-3">
+        <div class="col-12 col-md-6">
+          <label class="form-label" for="sg-name">Nom complet</label>
+          <input class="form-control" id="sg-name" type="text" placeholder="Yasmine Trabelsi" autocomplete="name">
+        </div>
+        <div class="col-12 col-md-6">
+          <label class="form-label" for="sg-city">Ville</label>
+          <select class="form-select" id="sg-city">
+            <option value="">Toutes les villes</option>
+          </select>
+        </div>
+        <div class="col-12 col-md-6">
+          <label class="form-label" for="sg-phone">Téléphone</label>
+          <input class="form-control is-invalid" id="sg-phone" type="tel" value="1234" aria-describedby="sg-phone-error" aria-invalid="true">
+          <div class="invalid-feedback" id="sg-phone-error">Entrez un numéro à 8 chiffres, par exemple 22 123 456.</div>
+        </div>
+        <div class="col-12 col-md-6 d-flex align-items-end">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="sg-delivery" checked>
+            <label class="form-check-label" for="sg-delivery">Livraison disponible</label>
+          </div>
+        </div>
+       </div>
+      </form>
+    </section>
+
+    <!-- Chips & badges -->
+    <section class="sg-section" aria-labelledby="sg-chips">
+      <h2 id="sg-chips">Filtres et badges</h2>
+      <div class="sg-panel">
+        <div class="chip-row mb-3" id="chips"></div>
+        <div class="d-flex flex-wrap gap-2 align-items-center">
+          <span class="badge-soft is-success"><i class="bi bi-truck" aria-hidden="true"></i> Livraison</span>
+          <span class="badge-soft"><i class="bi bi-shop" aria-hidden="true"></i> Retrait sur place</span>
+          <span class="badge-soft is-primary">Nouvelle</span>
+          <span class="badge-soft is-warning">Confirmée</span>
+          <span class="badge-soft is-success">Livrée</span>
+          <span class="badge-soft is-danger">Annulée</span>
+          <span id="rating-demo"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="sg-section" aria-labelledby="sg-categories">
+      <h2 id="sg-categories">Catégories</h2>
+      <div class="row g-2 g-md-3 row-cols-3 row-cols-md-6" id="categories"></div>
+    </section>
+
+    <!-- Shop cards -->
+    <section class="sg-section" aria-labelledby="sg-shops">
+      <div class="section-header">
+        <h2 id="sg-shops">Cartes boutique</h2>
+        <a href="shops.html">Toutes les boutiques</a>
+      </div>
+      <div class="row g-3 g-md-4" id="shops"></div>
+    </section>
+
+    <!-- Product cards -->
+    <section class="sg-section" aria-labelledby="sg-products">
+      <div class="section-header">
+        <h2 id="sg-products">Cartes produit</h2>
+      </div>
+      <div class="row g-3 g-md-4" id="products"></div>
+    </section>
+
+    <!-- Feedback states -->
+    <section class="sg-section" aria-labelledby="sg-states">
+      <h2 id="sg-states">États</h2>
+      <div class="row g-3">
+        <div class="col-12 col-md-6">
+          <div class="sg-panel h-100" id="empty-demo"></div>
+        </div>
+        <div class="col-12 col-md-6">
+          <div class="sg-panel h-100">
+            <p class="fw-semibold mb-3">Chargement (squelettes)</p>
+            <div class="row g-3" id="skeleton-demo"></div>
+            <p class="fw-semibold mt-4 mb-2">Messages</p>
+            <div class="d-flex flex-wrap gap-2">
+              <button class="btn btn-outline-primary btn-sm" type="button" data-toast="success">Succès</button>
+              <button class="btn btn-outline-primary btn-sm" type="button" data-toast="error">Erreur</button>
+              <button class="btn btn-outline-primary btn-sm" type="button" data-toast="info">Info</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script type="module" src="js/pages/styleguide.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+[
+  {
+    "id": "o-seed-1",
+    "shopId": "s1",
+    "customerId": "u9",
+    "customer": {
+      "name": "Yasmine Trabelsi",
+      "phone": "21600000009",
+      "city": "Tunis",
+      "address": "12 rue de Marseille, Tunis"
+    },
+    "items": [
+      {
+        "productId": "p1",
+        "name": "Jebba en lin brodée",
+        "price": 185,
+        "size": "M",
+        "color": "Sable",
+        "qty": 1
+      },
+      {
+        "productId": "p4",
+        "name": "Fouta de plage en coton",
+        "price": 35,
+        "size": null,
+        "color": "Rayé bleu",
+        "qty": 2
+      }
+    ],
+    "note": "Livraison après 17 h si possible.",
+    "subtotal": 255,
+    "deliveryFee": 8,
+    "total": 263,
+    "status": "new",
+    "createdAt": "2026-12-05T18:20:00.000Z"
+  },
+  {
+    "id": "o-seed-2",
+    "shopId": "s1",
+    "customerId": null,
+    "customer": {
+      "name": "Mehdi Khelifi",
+      "phone": "21600000010",
+      "city": "Sousse",
+      "address": "Résidence Les Jasmins, Sahloul"
+    },
+    "items": [
+      {
+        "productId": "p3",
+        "name": "Blouse brodée col tunisien",
+        "price": 89,
+        "size": "L",
+        "color": "Blanc",
+        "qty": 1
+      }
+    ],
+    "note": "",
+    "subtotal": 89,
+    "deliveryFee": 8,
+    "total": 97,
+    "status": "confirmed",
+    "createdAt": "2026-12-02T11:05:00.000Z"
+  },
+  {
+    "id": "o-seed-3",
+    "shopId": "s3",
+    "customerId": "u9",
+    "customer": {
+      "name": "Yasmine Trabelsi",
+      "phone": "21600000009",
+      "city": "Tunis",
+      "address": "12 rue de Marseille, Tunis"
+    },
+    "items": [
+      {
+        "productId": "p15",
+        "name": "Assortiment pour fêtes (40 pièces)",
+        "price": 95,
+        "size": null,
+        "color": null,
+        "qty": 1
+      }
+    ],
+    "note": "Pour le samedi 28.",
+    "subtotal": 95,
+    "deliveryFee": 10,
+    "total": 105,
+    "status": "delivered",
+    "createdAt": "2026-11-24T09:40:00.000Z"
+  },
+  {
+    "id": "o-seed-4",
+    "shopId": "s3",
+    "customerId": null,
+    "customer": {
+      "name": "Mehdi Khelifi",
+      "phone": "21600000010",
+      "city": "Sousse",
+      "address": "Résidence Les Jasmins, Sahloul"
+    },
+    "items": [
+      {
+        "productId": "p11",
+        "name": "Makroudh aux dattes (1 kg)",
+        "price": 28,
+        "size": null,
+        "color": null,
+        "qty": 2
+      },
+      {
+        "productId": "p14",
+        "name": "Ghraiba au pois chiche (500 g)",
+        "price": 18,
+        "size": null,
+        "color": null,
+        "qty": 1
+      }
+    ],
+    "note": "",
+    "subtotal": 74,
+    "deliveryFee": 10,
+    "total": 84,
+    "status": "new",
+    "createdAt": "2026-12-06T08:15:00.000Z"
+  }
+]
